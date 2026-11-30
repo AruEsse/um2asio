@@ -1,5 +1,5 @@
 # UM2 ASIO (WinUSB)
-n*[English version](README.md) · Licenza [MIT](LICENSE)*
+*[English version](README.md) · Licenza [MIT](LICENSE)*
 
 Driver ASIO in user mode per Behringer UM2 (TI PCM2902, VID 08BB PID 2902). Usa WinUSB
 (incluso in Windows) e i trasferimenti isocroni WinUSB, quindi non serve nessun driver
