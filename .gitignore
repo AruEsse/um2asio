@@ -1,0 +1,7 @@
+bin/
+obj/
+results/
+*.obj
+*.res
+*.exp
+*.lib
